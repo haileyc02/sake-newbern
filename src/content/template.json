@@ -127,7 +127,7 @@
         "name": "Hibachi",
         "description": "Cooked at your table by our hibachi chefs. Served with soup, salad and 2 pieces of grilled shrimp.",
         "price": "from $14.99",
-        "image": "/images/restaurant/carousel/c01-hibachi-show-flame.jpg",
+        "image": "/images/restaurant/dishes/hibachi-flame.jpg",
         "imageLabel": "Hibachi · 800×1000",
         "button": "View hibachi menu",
         "menuLink": "#menu-hibachi"
